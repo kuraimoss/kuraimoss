@@ -42,12 +42,21 @@ Recent products and client work. More on [kuraimos.com](https://kuraimos.com/#pr
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://kuraimos.com/projects/wipace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/wipace-dark.svg" /><img src="assets/projects/wipace.svg" width="100%" alt="WiPace preview" /></picture></a>
+      <h3>WiPace</h3>
+      <p>The project management platform I built for Wimatic's engineering team: a Kanban board with review and approval, timelines, Odoo purchase requests, and a live project monitor.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Fastify</code> <code>PostgreSQL</code> <code>Docker</code></p>
+      <p><a href="https://kuraimos.com/projects/wipace">Case study &#8599;</a></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://jobfolio.kuraimos.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jobfolio-dark.svg" /><img src="assets/projects/jobfolio.svg" width="100%" alt="Jobfolio screenshot" /></picture></a>
       <h3>Jobfolio</h3>
       <p>A CV and cover-letter builder with an interactive editor, responsive templates, and PDF export.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Docker</code> <code>Tailwind CSS</code></p>
       <p><a href="https://jobfolio.kuraimos.com">Live site &#8599;</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://webmail.kuraimos.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/webmail-dark.svg" /><img src="assets/projects/webmail.svg" width="100%" alt="Webmail screenshot" /></picture></a>
       <h3>Webmail</h3>
@@ -55,8 +64,6 @@ Recent products and client work. More on [kuraimos.com](https://kuraimos.com/#pr
       <p><code>React</code> <code>TypeScript</code> <code>Hapi</code> <code>PostgreSQL</code> <code>Docker</code></p>
       <p><a href="https://webmail.kuraimos.com">Live site &#8599;</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://snapnstyle.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/snapnstyle-dark.svg" /><img src="assets/projects/snapnstyle.svg" width="100%" alt="SNap &amp; Style screenshot" /></picture></a>
       <h3>SNap &amp; Style payments</h3>
@@ -64,6 +71,8 @@ Recent products and client work. More on [kuraimos.com](https://kuraimos.com/#pr
       <p><code>Laravel</code> <code>SQLite</code> <code>Payment gateway</code></p>
       <p><a href="https://snapnstyle.id">Live site &#8599;</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://platdetection.kuraimos.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/plat-detection-dark.svg" /><img src="assets/projects/plat-detection.svg" width="100%" alt="Plat Detection API screenshot" /></picture></a>
       <h3>Plat Detection API</h3>
@@ -71,8 +80,6 @@ Recent products and client work. More on [kuraimos.com](https://kuraimos.com/#pr
       <p><code>Go</code> <code>Python</code> <code>OpenCV</code> <code>NumPy</code></p>
       <p><a href="https://platdetection.kuraimos.com">Live site &#8599;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/kuraimoss/UAS-MachineLearning">Source</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://wa.me/6283140919553?text=Haloo%20kuraBOT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/kurabot-dark.svg" /><img src="assets/projects/kurabot.svg" width="100%" alt="kuraBOT illustration" /></picture></a>
       <h3>kuraBOT</h3>
@@ -80,6 +87,8 @@ Recent products and client work. More on [kuraimos.com](https://kuraimos.com/#pr
       <p><code>Node.js</code> <code>Express</code> <code>OpenAI API</code></p>
       <p><a href="https://wa.me/6283140919553?text=Haloo%20kuraBOT">Chat on WhatsApp &#8599;</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://christoophotography.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photography-dark.svg" /><img src="assets/projects/photography.svg" width="100%" alt="Full-Stack Photography screenshot" /></picture></a>
       <h3>Full-Stack Photography</h3>
