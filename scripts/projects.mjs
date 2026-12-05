@@ -8,7 +8,7 @@ export const PROJECTS = [
   { slug: 'jobfolio', title: 'Jobfolio', tint: 'butter', image: 'https://kuraimos.com/uploads/193b841e-f121-44a9-a7fc-0c19b50539f0.jpg' },
   { slug: 'webmail', title: 'Webmail', tint: 'rose', image: 'https://kuraimos.com/uploads/1de76fc9-3354-419e-8097-790dbdfff420.jpg' },
   { slug: 'snapnstyle', title: 'SNap & Style payments', tint: 'peach', image: 'https://kuraimos.com/uploads/bcf5826d-4df9-4d85-8bdf-f48bbe0e86ad.jpg' },
-  { slug: 'plat-detection', title: 'Plat Detection API', tint: 'sky', image: 'https://kuraimos.com/uploads/3f68c7bc-46c9-45eb-a279-4883e001b6dc.jpg' },
+  { slug: 'plat-detection', title: 'Plat Detection API', tint: 'sky', image: 'https://kuraimos.com/uploads/8e2ccf65-cc2c-4051-a26a-ff0284f4ebca.jpg' },
   { slug: 'kurabot', title: 'kuraBOT', tint: 'mint', image: 'https://kuraimos.com/uploads/6ffca5ab-5218-4c7d-819f-4fa68fa9d13f.jpg' },
   { slug: 'photography', title: 'Full-Stack Photography', tint: 'lavender', image: 'https://kuraimos.com/uploads/8fbaa281-2a85-467e-b1af-5bead8bff787.jpg' },
 ];
