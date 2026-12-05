@@ -76,8 +76,8 @@ Recent products and client work. More on [kuraimos.com](https://kuraimos.com/#pr
     <td width="50%" valign="top">
       <a href="https://platdetection.kuraimos.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/plat-detection-dark.svg" /><img src="assets/projects/plat-detection.svg" width="100%" alt="Plat Detection API screenshot" /></picture></a>
       <h3>Plat Detection API</h3>
-      <p>Reads vehicle license plates from a photo and looks up the registration region (Samsat).</p>
-      <p><code>Go</code> <code>Python</code> <code>OpenCV</code> <code>NumPy</code></p>
+      <p>Reads Indonesian license plates from a photo and finds the region and Samsat office. A self-trained YOLOv8 detector and lightweight readers that cross-check each other, usually under a second on CPU; 173 of 175 test plates read exactly.</p>
+      <p><code>Go</code> <code>Python</code> <code>PyTorch</code> <code>YOLOv8</code> <code>OpenCV</code></p>
       <p><a href="https://platdetection.kuraimos.com">Live site &#8599;</a> &nbsp;&middot;&nbsp; <a href="https://github.com/kuraimoss/UAS-MachineLearning">Source</a></p>
     </td>
     <td width="50%" valign="top">
